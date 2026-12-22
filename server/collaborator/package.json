@@ -70,7 +70,7 @@
     "@hocuspocus/transformer": "^2.15.2",
     "@tiptap/core": "^2.11.7",
     "@tiptap/html": "^2.11.7",
-    "mongodb": "^6.16.0",
+    "mongodb": "^7.9.0",
     "yjs": "^13.6.27",
     "express": "^4.21.2",
     "body-parser": "^1.20.3",
